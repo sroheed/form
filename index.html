@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <main class="container bg-light m-5">
+        <div class="d-flex align-content-between">
+            <form action=""  onsubmit="checkForm(this);">
+                <div class="input-group p-1 ">
+                    <div class="col"><label for="">Société</label></div>
+                    <div class="col"><input class="form-control" type="text" id="societe" required></div>
+                </div>
+
+                <div class="input-group p-1">
+                    <div class="col"><label for="">Personne à contacter </label></div>
+                    <div class="col"><input class="form-control" type="text" id="personContacter" required></div>
+                </div>
+                <div class="input-group p-1">
+                    <div class="col"><label for="" class="form-label">Address de l'entreprise</label></div>
+                    <div class="col"><input class="form-control" type="textArea"></div>
+                </div>
+                <div class="input-group p-1 ">
+                   <div class="col"> <label for="">Code postal</label></div>
+                    <div class="col"><input class="form-control" type="text" name="" id="codePostal" required></div>
+                </div>
+                <div class="input-group p-1">
+                    <div class="col"><label for="">Ville</label></div>
+                    <div class="col"><input class="form-control" type="text" name="" id="ville" required></div>
+                </div>
+                <div class="input-group p-1">
+
+                    <div class="col"><label for="email">email</label></div>
+                    <div class="col"><input class="form-control" type="text" id="email"></div>
+                </div>
+                <div class="input-group p-1">
+
+                    <div class="col"><label for="">Téléphone</label></div>
+                    <div class="col"><input class="form-control" type="text" name="" id="telephone"></div>
+                </div>
+                <div class="input-group">
+
+                    <div class="col"><label for="">l'environnement </label></div>
+                    <div class="col"><select name="" id="environnement"  class="form-select p-2">
+                        <option value="laison">laison</option>
+                        <option value="teleTravail">Tele travaille </option>
+                        <option value="autre">Autre option</option>
+                    </select></div>
+                </div>
+                <div class="btn-group p-2">
+                    <input type="submit" name="envoyer" class="btn btn-primary">
+                    <input type="reset" name="Effacer" class="btn btn-danger">
+                </div>
+                
+
+            </form>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
